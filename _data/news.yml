@@ -10,11 +10,11 @@
 - date: 2026-09-18
   text: AgentMesh accepted to ATC '26!
 
-#- date: 2026-05-01
-#  text: Our paper on <em>your topic</em> was accepted to <strong>Venue 2026</strong>.
+- date: 2026-10-26
+  text: TRIAGE accepted to PPoPP '27.
 
-#- date: 2026-02-15
-#  text: Started as a research intern at <strong>Organization</strong>.
+- date: 2026-11-04
+  text: Enrolled as a VAR at Yale.
 
-#- date: 2025-09-01
-#  text: Began my PhD at Peking University.
+- date: 2026-11-17
+  text: Presented AgentMesh at SIGOPS ATC 2026.

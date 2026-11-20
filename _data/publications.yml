@@ -14,6 +14,12 @@
 # Co-first authors: put * after each equal contributor in `authors`
 #   (e.g. "Yuchen Xu*, Jane Coauthor*, ..."), then add: note: "* Equal contribution"
 
+- title: "AgentMesh: Toward Redundancy- and Barrier-Free Dataflow in Multi-Agent Systems"
+  url: "https://dl.acm.org/doi/10.1145/3828523.3857023"
+  authors: "Yuchen Xu, Yang Li, Yitao Yuan, Nengyuan Zhang, Yaojing Wang, Haoyu You, Xiaohan Hou, Shaoke Fang, Mingrui Liu, Mufeng Liu, Chen Sun, Xia Zhu, Bingyang Liu, Wenfei Wu"
+  venue: "The 2026 ACM SIGOPS Annual Technical Conference (<span class='venue-key'>ATC '26</span>)"
+  year: 2026
+
 - title: "Multipath Collective Communication Beyond Scale-up Networks in GPU Clouds"
   url: "https://dl.acm.org/doi/10.1145/3767295.3769330"
   authors: "Yuchen Xu, Jianglong Nie, Baojia Li, Mingzhuo Chen, Hao Lu, Guanyu Qu, Zhenchuan Liu, Shuangshuang Yin, Xiaojie Huang, Chunzhi He, Yinben Xia, Quan Wen, Xiang Li, Zekun He, Yachen Wang, Xianneng Zou, Congcong Miao, Wenfei Wu"

@@ -6,11 +6,18 @@
     </figure>
     <div class="about-header">
       <h1 class="name">{{ site.author }}</h1>
-      <p class="role">{{ site.role }}{% if site.affiliation %} &middot; {{ site.affiliation }}{% endif %}</p>
+      <div class="roles">
+        {% for position in site.positions %}
+        <p class="role">
+          <span>{{ position.role }}{% if position.affiliation %} &middot; {{ position.affiliation }}{% endif %}</span>
+          {% if position.email %}<a class="link-item role-email" href="mailto:{{ position.email }}" aria-label="Email at {{ position.affiliation | escape }}" title="{{ position.email }}">{% include icon.html name='email' %}<span>Email</span></a>{% endif %}
+        </p>
+        {% endfor %}
+      </div>
       {% if site.links %}
-      <p class="links">
-        {% for link in site.links %}<a class="link-item" href="{{ link.url }}"{% if link.url contains '://' %} target="_blank" rel="noopener"{% endif %}>{% if link.icon %}{% include icon.html name=link.icon %}{% endif %}<span>{{ link.name }}</span></a>{% if forloop.first %}<span class="sep">&middot;</span>{% endif %}{% endfor %}
-      </p>
+      <div class="links">
+        {% for link in site.links %}<a class="link-item" href="{{ link.url }}"{% if link.url contains '://' %} target="_blank" rel="noopener"{% endif %}>{% if link.icon %}{% include icon.html name=link.icon %}{% endif %}<span>{{ link.name }}</span></a>{% endfor %}
+      </div>
       {% endif %}
     </div>
     <p class="bio">{{ site.bio }}</p>

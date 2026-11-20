@@ -7,18 +7,27 @@
 # --- Identity ---------------------------------------------------------
 title: Yuchen Xu's Homepage            # your name (shown as the site title)
 author: Yuchen Xu                      # used to bold your name in author lists
-role: Ph.D. Student
-affiliation: Peking University
-email: xu.yuchen@pku.edu.cn
+# email: xu.yuchen@pku.edu.cn
+positions:
+  - role: Visiting Assistant in Research
+    affiliation: Yale University
+    email: yuchen.xu@yale.edu
+  - role: Ph.D. Student
+    affiliation: Peking University
+    email: xu.yuchen@pku.edu.cn
 
 # One short paragraph for the hero / About section. Inline HTML is allowed.
 bio: >
-  I am a fifth-year Ph.D. student with the Institute of Data Science and Engineering,
+  I am now a Visiting Assistant in Research with the
+  <a href="https://engineering.yale.edu/academic-study/departments/computer-science">Department of Computer Science</a>,
+  <a href="https://www.yale.edu/">Yale University</a>,
+  under the supervision of Prof. <a href="http://cs-www.cs.yale.edu/homes/yry/">Y. Richard Yang</a>.
+  I am a fifth-year Ph.D. student with the
   <a href="https://cs.pku.edu.cn/English/Home.htm">School of Computer Science</a>,
   <a href="https://english.pku.edu.cn/">Peking University</a>,
   under the supervision of Dr. <a href="https://wenfei-wu.github.io/">Wenfei Wu</a>.
   My research focuses on distributed systems for AI,
-  including LLM training, inference, and multi-agent systems.
+  including LLM training, inference, and agentic systems.
   I graduated from the
   <a href="https://eecs.pku.edu.cn/en/">School of Electronics Engineering and Computer Science</a>,
   Peking University, with a Bachelor's degree in Computer Science and Technology,
@@ -31,12 +40,9 @@ photo_alt: April 2026 at the Edinburgh International Conference Centre, Edinburg
 # photo_caption: Yuchen Xu, 2025          # optional visible caption shown under the photo
 
 # --- Links ------------------------------------------------------------
-# Shown as a row in the hero and as a list in Contact.
+# Shown as a row below the positions and their email links.
 # Remove any you don't use; add more freely. Order is preserved.
 links:
-  - name: Email
-    url: mailto:xu.yuchen@pku.edu.cn
-    icon: email
   - name: Google Scholar
     url: https://scholar.google.com/citations?user=ySXt7TQAAAAJ
     icon: scholar

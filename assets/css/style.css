@@ -224,23 +224,34 @@ main {
 }
 .about-header { grid-area: header; min-width: 0; }
 .name { font-size: 30px; font-weight: 700; margin: 0 0 4px; }
-.role { color: var(--fg-muted); margin: 0 0 12px; }
+.roles { margin-bottom: 12px; }
+.role { color: var(--fg-muted); margin: 0; line-height: 1.45; }
+.role + .role { margin-top: 2px; }
+.role-email {
+  margin-left: 0.35em;
+  font-size: inherit;
+  vertical-align: middle;
+  white-space: nowrap;
+}
+.role-email .ic { width: 1em; height: 1em; }
+/* Official HEX colors: https://yaleidentity.yale.edu/core-identity-elements/yale-colors */
+.role-email[href$="@yale.edu"] .ic { color: #00366b; }
+/* https://vim.pku.edu.cn/cjwt/index.htm */
+.role-email[href$="@pku.edu.cn"] .ic { color: #94070a; }
 .bio { grid-area: bio; margin: 0; }   /* starts below the photo, full width */
 .links {
   display: flex;
-  flex-wrap: nowrap;            /* all links on one line, no scrolling */
+  flex-wrap: wrap;
   align-items: center;
-  justify-content: space-between; /* spread across the full width to the right edge */
-  gap: 10px;
+  justify-content: flex-start;
+  gap: 8px;
   margin: 0;
   font-size: 0.85em;            /* base size for the row */
 }
 .links a { white-space: nowrap; }
-.links .sep { color: var(--fg-muted); opacity: 0.6; }
 .link-item { display: inline-flex; align-items: center; gap: 0.4em; }
 /* uniform square box: every icon reads the same visual size and matches the text */
 .ic { width: 1.05em; height: 1.05em; object-fit: contain; flex: 0 0 auto; }
-.links .link-item:first-child { font-size: 1.25em; }   /* Email + its icon larger */
 .ic-scholar { width: 1em; height: 1em; }                /* Google Scholar: a touch under the others */
 
 @media (max-width: 560px) {
