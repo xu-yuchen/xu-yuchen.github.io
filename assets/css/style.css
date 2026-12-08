@@ -235,7 +235,7 @@ main {
 }
 .role-email .ic { width: 1em; height: 1em; }
 /* Official HEX colors: https://yaleidentity.yale.edu/core-identity-elements/yale-colors */
-.role-email[href$="@yale.edu"] .ic { color: #00366b; }
+.role-email[href$="@yale.edu"] .ic { color: #00356b; }
 /* https://vim.pku.edu.cn/cjwt/index.htm */
 .role-email[href$="@pku.edu.cn"] .ic { color: #94070a; }
 .bio { grid-area: bio; margin: 0; }   /* starts below the photo, full width */
